@@ -1,61 +1,73 @@
-# SASENS IA – Sistema de Análise de Sentimentos AI 📱
+# 🧠 SASENS IA – Sistema de Análise de Sentimentos AI
 
 ![Python](https://img.shields.io/badge/Python-3.8%2B-blue)
-![Machine Learning](https://img.shields.io/badge/Machine%20Learning-Sentiment%20Analysis-orange)
+![React](https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB)
+![MongoDB](https://img.shields.io/badge/MongoDB-4EA94B?style=flat&logo=mongodb&logoColor=white)
+![Machine Learning](https://img.shields.io/badge/NLP-Sentiment%20Analysis-orange)
 ![License](https://img.shields.io/badge/License-MIT-green)
 
-## Descrição
-
-SASENS IA é uma ferramenta avançada de análise de sentimentos que utiliza **Processamento de Linguagem Natural (NLP)** para identificar emoções em textos. Com suporte para dados coletados de redes sociais como **Instagram**, além de textos inseridos manualmente (comentários, avaliações, artigos, mensagens, etc.), o sistema fornece insights valiosos sobre a percepção do público.
-
-O projeto combina **Python, React.js, MongoDB** e técnicas de NLP para criar uma solução completa de análise e visualização de sentimentos.
+O **SASENS IA** é uma solução robusta de Processamento de Linguagem Natural (NLP) focada em identificar e categorizar emoções em dados textuais. O sistema permite extrair insights estratégicos de comentários do Instagram, avaliações de produtos e mensagens diretas, transformando texto bruto em dados acionáveis.
 
 ---
 
-## 🚀 Tecnologias Utilizadas
+## ✨ Funcionalidades
 
-### 🔹 Back-end (Processamento de Texto e API)
-- **Linguagem:** Python
-- **Análise de Sentimentos:** pysentimiento (aqui podemos inserir outros modelos. obs: pesquisar)
-- **Frameworks para API:** Flask ou FastAPI
+* **Extração de Dados:** Suporte para coleta de comentários e menções via API do Instagram.
+* **Processamento NLP:** Classificação de sentimentos (Positivo, Negativo, Neutro) e detecção de emoções.
+* **Dashboard Interativo:** Visualização de gráficos de tendência e nuvem de palavras em tempo real.
+* **Histórico de Análises:** Armazenamento persistente de resultados para acompanhamento temporal.
 
-### 🔹 Front-end (Visualização e Interface do Usuário)
-- **Linguagem:** JavaScript
-- **Framework:** React.js
-- **Estilização:** HTML, CSS e JS
+## 🛠️ Stack Tecnológica
 
-### 🔹 Banco de Dados (Armazenamento de Resultados)
-- **Banco:** MongoDB
+### Back-end & Inteligência Artificial
+* **Python:** Core do processamento e lógica de negócio.
+* **NLP:** Utilizando `pysentimiento` (baseado em BERT/Transformers) com suporte planejado para `NLTK` ou `SpaCy`.
+* **API:** Flask ou FastAPI para servir os modelos de IA.
 
----
+### Front-end (Visualização)
+* **React.js:** Interface moderna e componentes reativos.
+* **Tailwind CSS:** Design responsivo e estilização otimizada.
 
-## 🛠 Contribuição
-
-Contribuições são bem-vindas! Para colaborar:
-
-1. Faça um **fork** do repositório.
-2. Crie uma **branch** para a nova feature:
-   ```sh
-   git checkout -b minha-feature
-   ```
-3. Faça o **commit** das mudanças:
-   ```sh
-   git commit -m "Adiciona nova funcionalidade"
-   ```
-4. Envie para o repositório remoto:
-   ```sh
-   git push origin minha-feature
-   ```
-5. Abra um **Pull Request** no GitHub.
+### Banco de Dados
+* **MongoDB:** Banco NoSQL para armazenamento flexível de documentos e metadados de sentimentos.
 
 ---
 
-## 📜 Licença
+## 🚀 Instalação e Configuração
 
-Este projeto está licenciado sob a **MIT License** – veja o arquivo `LICENSE` para mais detalhes.
+### Pré-requisitos
+* Python 3.8+ e Node.js 18+
+* Instância do MongoDB (Local ou Atlas)
+
+### Configuração do Backend
+1. cd backend
+2. python -m venv .venv
+3. source .venv/bin/activate  # (.venv\Scripts\activate no Windows)
+4. pip install -r requirements.txt
+5. python app.py
+
+### Configuração do Frontend
+1. cd frontend
+2. npm install
+3. npm start
 
 ---
 
-## 📞 Contato
+## 🤝 Contribuição
 
-🚀 Desenvolvido com ❤️ por [Richard, Fernanda & Matheus].
+1. Faça um **Fork** do repositório.
+2. Crie uma **Branch** (`git checkout -b feature/sua-feature`).
+3. Dê um **Commit** (`git commit -m 'feat: Adiciona nova funcionalidade'`).
+4. Faça o **Push** (`git push origin feature/sua-feature`).
+5. Abra um **Pull Request**.
+
+---
+
+## 👨‍💻 Equipe
+
+* **Richard Oliveira** - [GitHub](https://github.com/RDEsley)
+* **Fernanda Mey** - [GitHub](https://github.com/FeMeNiKi)
+* **Matheus**
+
+---
+Este projeto está sob a licença MIT. Desenvolvido com ❤️ pela equipe SASENS.
