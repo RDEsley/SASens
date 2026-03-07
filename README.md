@@ -6,7 +6,7 @@
 ![Machine Learning](https://img.shields.io/badge/NLP-Sentiment%20Analysis-orange)
 ![License](https://img.shields.io/badge/License-MIT-green)
 
-O **SASENS IA** é uma solução robusta de Processamento de Linguagem Natural (NLP) focada em identificar e categorizar emoções em dados textuais. O sistema permite extrair insights estratégicos de comentários do Instagram, avaliações de produtos e mensagens diretas, transformando texto bruto em dados acionáveis.
+O **SASENS** é uma solução robusta de Processamento de Linguagem Natural (NLP) focada em identificar e categorizar emoções em dados textuais. O sistema permite extrair insights estratégicos de comentários do Instagram, avaliações de produtos e mensagens diretas, transformando texto bruto em dados acionáveis.
 
 ---
 
@@ -71,3 +71,4 @@ O **SASENS IA** é uma solução robusta de Processamento de Linguagem Natural (
 
 ---
 Este projeto está sob a licença MIT. Desenvolvido com ❤️ pela equipe SASENS.
+
