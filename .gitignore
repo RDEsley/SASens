@@ -398,3 +398,25 @@ FodyWeavers.xsd
 
 # JetBrains Rider
 *.sln.iml
+
+# -----------------------
+# SASENS (React + Python)
+# -----------------------
+
+# Frontend
+frontend/build/
+frontend/node_modules/.cache/
+
+# Backend
+backend/.venv/
+backend/.pytest_cache/
+backend/data/
+
+# Environment files
+.env
+.env.*
+!.env.example
+
+# Python cache (global reinforcement)
+**/__pycache__/
+**/*.pyc
