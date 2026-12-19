@@ -9,13 +9,13 @@ Sistema de analise de sentimentos para textos e postagens, com classificacao aut
 
 ---
 
-## Visao Geral
+## Visão Geral
 
 O SASENS foi estruturado como um MVP completo, com foco em:
 
 - experiencia simples para analise de texto;
 - arquitetura separada entre frontend e backend;
-- pipeline de NLP local (sem custo por requisicao);
+- pipeline de NLP local (sem custo por requisição);
 - historico de analises e painel de tendencias.
 
 ### Funcionalidades
@@ -29,7 +29,7 @@ O SASENS foi estruturado como um MVP completo, com foco em:
 - Dashboard de tendencia temporal por sentimento (`/trends`)
 - Feedback de classificacao com voto de acerto/erro (`/feedback`)
 - Metricas basicas de qualidade percebida com recorte por classe (`/metrics`)
-- Fallback heuristico quando o modelo NLP nao estiver disponivel
+- Fallback heuristico quando o modelo NLP não estiver disponivel
 
 ---
 
@@ -65,7 +65,7 @@ Documentacao complementar:
 
 ---
 
-## Stack Tecnologica
+## Stack Tecnológica
 
 - **Frontend**: React, React Router, Testing Library
 - **Backend**: FastAPI, Pydantic, Uvicorn
@@ -77,7 +77,7 @@ Documentacao complementar:
 
 ## Como Executar
 
-### Onboarding Rapido (backend + frontend)
+### Onboarding Rápido (backend + frontend)
 
 Execute os comandos abaixo a partir da raiz do projeto.
 
@@ -105,7 +105,7 @@ Aplicacao:
 - Frontend: `http://localhost:3000`
 - Backend: `http://localhost:8000`
 
-### Configuracao de ambiente (frontend)
+### Configuração de ambiente (frontend)
 
 Por padrao, o frontend usa `http://localhost:8000`. Para customizar:
 
@@ -118,7 +118,7 @@ REACT_APP_API_URL=http://localhost:8000
 
 ## API Endpoints
 
-| Metodo | Endpoint | Descricao |
+| Metodo | Endpoint | Descrição |
 |---|---|---|
 | `GET` | `/health` | Healthcheck da API |
 | `POST` | `/analyze` | Analisa sentimento de um texto |
@@ -130,7 +130,7 @@ REACT_APP_API_URL=http://localhost:8000
 | `GET` | `/models/versions` | Lista versoes treinadas e versao ativa |
 | `POST` | `/models/activate` | Ativa uma versao treinada para inferencia |
 
-### Exemplo de requisicao
+### Exemplo de requisição
 
 ```json
 {
@@ -177,7 +177,7 @@ Modelo principal utilizado:
 
 - `cardiffnlp/twitter-xlm-roberta-base-sentiment`
 
-Caso o modelo/dependencias nao estejam disponiveis, o sistema usa fallback heuristico.
+Caso o modelo/dependencias não estejam disponiveis, o sistema usa fallback heuristico.
 
 Forcar fallback:
 
@@ -223,7 +223,7 @@ curl -X POST http://localhost:8000/models/activate \
 
 ---
 
-## Limitacoes Atuais
+## Limitações Atuais
 
 - Warm-up inicial pode aumentar latencia na primeira inferencia.
 - Sarcasmo/ironia e linguagem muito contextual podem reduzir acuracia.
@@ -240,7 +240,7 @@ curl -X POST http://localhost:8000/models/activate \
 
 ---
 
-## Licenca
+## Licença
 
 Este projeto esta sob a licenca [MIT](LICENSE).
 
